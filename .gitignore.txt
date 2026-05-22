@@ -1,0 +1,21 @@
+# Build output
+build/
+*.pro.user
+*.pro.user.*
+
+# Qt Creator
+.qtcreator/
+*.autosave
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.a
+*.lib
+
+# MOC / UIC generated
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
